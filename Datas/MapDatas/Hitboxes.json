@@ -1,0 +1,16 @@
+{
+  "WolrdAssets.Grass": [
+    {
+      "TopLeft": [10, 20],
+      "TopRight": [50, 20],
+      "BottomLeft": [10, 100],
+      "BottomRight": [50, 100]
+    },
+    {
+      "TopLeft": [60, 20],
+      "TopRight": [100, 20],
+      "BottomLeft": [60, 100],
+      "BottomRight": [100, 100]
+    }
+  ]
+}

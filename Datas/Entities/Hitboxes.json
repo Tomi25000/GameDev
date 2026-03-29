@@ -1,0 +1,8 @@
+{
+  "Entity.Player": {
+    "TopLeft": [10, 20],
+    "TopRight": [50, 20],
+    "BottomLeft": [10, 100],
+    "BottomRight": [50, 100]
+  }
+}

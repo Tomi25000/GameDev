@@ -1,0 +1,10 @@
+{
+    "Inventory.PlayerInv": {
+      "invSlotdefSize": 32,
+      "paddingX": 8,
+      "paddingY": 8,
+      "x": 100,
+      "y": 200
+    }
+  
+}

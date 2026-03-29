@@ -1,0 +1,9 @@
+WorldAssets.Wheat::0 WorldAssets.Wheat::0 WorldAssets.GrowingWheat::0 0::0 WorldAssets.PearlTree::0 0::0 WorldAssets.Wheat::0 WorldAssets.Wheat::0 0::0 0::0 0::0 0::0 0::0 WorldAssets.PearlTree::0 0::0 0::0
+0::0 WorldAssets.PearlTree::0 0::0 WorldAssets.Wheat::0 0::0 WorldAssets.Wheat::0 0::0 WorldAssets.Wheat::0 0::0 WorldAssets.Wheat::0 WorldAssets.Wheat::0 WorldAssets.Wheat::0 WorldAssets.Wheat::0 0::0 0::0 0::0
+0::0 0::0 WorldAssets.Wheat::0 WorldAssets.Wheat::0 0::0 0::0 0::0 WorldAssets.Wheat::0 WorldAssets.Wheat::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0
+0::0 0::0 0::0 0::0 0::0 WorldAssets.Wheat::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0
+0::0 0::0 WorldAssets.Wheat::0 WorldAssets.Wheat::0 0::0 WorldAssets.Wheat::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0
+0::0 0::0 WorldAssets.Wheat::0 0::0 0::0 0::0 0::0 WorldAssets.PearlTree::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0
+0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 WorldAssets.PearlTree::0 0::0 0::0 0::0 0::0 0::0
+0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0
+0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0 0::0

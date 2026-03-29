@@ -1,0 +1,22 @@
+{
+  "0" : "Entities.Entity",
+  "1" : "Entities.Player",
+  "2" : "WorldAssets.WorldAssets",
+  "3" : "WorldAssets.Grass",
+  "4" : "Inventory.Inventory",
+  "5" : "Inventory.PlayerInv",
+  "6" : "Items.Sword",
+  "7" : "Items.Axe",
+  "8" : "Items.Hoe",
+  "9" : "WorldAssets.Soil",
+  "10" : "WorldAssets.PearlTree",
+  "11" : "WorldAssets.ChoppedTree",
+  "12" : "Items.Can",
+  "13" : "Items.WheatSeed",
+  "14" : "Items.PearlSapling",
+  "15" : "WorldAssets.GrowingWheat",
+  "16" : "WorldAssets.Wheat",
+  "17" : "Entities.Slime",
+  "18" : "WorldAssets.Sapling",
+  "19" : "Items.Sword"
+}

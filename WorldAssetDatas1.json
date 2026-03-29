@@ -1,0 +1,52 @@
+{
+  "WorldAssets.Stone": {
+    "assetWidth": 0,
+    "assetHeight": 0,
+    "scale": 0,
+    "h": {
+      "hitboxes": {
+        "BottomRight": [
+          0,
+          0
+        ],
+        "BottomLeft": [
+          0,
+          0
+        ],
+        "TopRight": [
+          0,
+          0
+        ],
+        "TopLeft": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+   "WorldAssets.Grass": {
+    "assetWidth": 0,
+    "assetHeight": 0,
+    "scale": 0,
+    "h": {
+      "hitboxes": {
+        "BottomRight": [
+          0,
+          0
+        ],
+        "BottomLeft": [
+          0,
+          0
+        ],
+        "TopRight": [
+          0,
+          0
+        ],
+        "TopLeft": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
